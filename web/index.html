@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kanban board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="title">Kanban board</h1>
+    <form id="add-card" autocomplete="off">
+      <input id="card-title" placeholder="New card title" required maxlength="120">
+      <select id="card-priority"><option>normal</option><option>high</option><option>low</option></select>
+      <button type="submit">Add to first column</button>
+    </form>
+    <p id="message" role="status"></p>
+  </header>
+  <main id="board"></main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
