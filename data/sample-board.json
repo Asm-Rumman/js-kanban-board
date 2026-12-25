@@ -1,0 +1,17 @@
+{
+  "title": "Training week plan",
+  "nextCardId": 6,
+  "columns": [
+    { "name": "To do", "limit": null, "cards": [
+      { "id": 1, "title": "Print attendance sheets", "priority": "normal", "assignee": "" },
+      { "id": 2, "title": "Book the training room", "priority": "high", "assignee": "Rina" }
+    ] },
+    { "name": "Doing", "limit": 2, "cards": [
+      { "id": 3, "title": "Prepare slides", "priority": "high", "assignee": "Karim" },
+      { "id": 4, "title": "Test projector", "priority": "low", "assignee": "" }
+    ] },
+    { "name": "Done", "limit": null, "cards": [
+      { "id": 5, "title": "Send invitations", "priority": "normal", "assignee": "Rina" }
+    ] }
+  ]
+}
